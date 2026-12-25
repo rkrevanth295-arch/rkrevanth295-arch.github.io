@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 725 500" fill="none">
+  <rect width="725" height="500" fill="#0B0E14" />
+  <defs>
+    <radialGradient id="wobble-glow" cx="70%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.28" />
+      <stop offset="55%" stop-color="#8B5CF6" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#0B0E14" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="wobble-grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="rgba(255,255,255,0.045)" stroke-width="1" />
+    </pattern>
+  </defs>
+  <rect width="725" height="500" fill="url(#wobble-grid)" />
+  <rect width="725" height="500" fill="url(#wobble-glow)" />
+
+  <!-- Architectural rings symbolizing consent-gated identity -->
+  <circle cx="515" cy="240" r="138" stroke="rgba(59,130,246,0.22)" stroke-width="1.5" stroke-dasharray="6 6" />
+  <circle cx="515" cy="240" r="96" stroke="rgba(139,92,246,0.35)" stroke-width="1.5" />
+  <circle cx="515" cy="240" r="54" fill="rgba(59,130,246,0.12)" stroke="#60A5FA" stroke-width="1.5" />
+  <circle cx="515" cy="228" r="16" fill="#93C5FD" fill-opacity="0.85" />
+  <path d="M487 268c0-15.5 12.5-26 28-26s28 10.5 28 26" stroke="#C4B5FD" stroke-width="2.5" stroke-linecap="round" />
+
+  <!-- Connection nodes -->
+  <circle cx="386" cy="184" r="7" fill="#3B82F6" />
+  <circle cx="628" cy="168" r="7" fill="#8B5CF6" />
+  <line x1="393" y1="186" x2="465" y2="220" stroke="rgba(96,165,250,0.45)" stroke-width="1.5" />
+  <line x1="621" y1="172" x2="564" y2="216" stroke="rgba(167,139,250,0.45)" stroke-width="1.5" />
+
+  <!-- Typography -->
+  <rect x="48" y="48" width="166" height="28" rx="14" fill="rgba(59,130,246,0.12)" stroke="rgba(59,130,246,0.35)" />
+  <text x="64" y="66" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="12" letter-spacing="1.2">SOCIAL PLATFORM</text>
+  <text x="48" y="218" fill="#F3F4F6" font-family="Inter, system-ui, sans-serif" font-weight="700" font-size="52" letter-spacing="-1.5">Wobble</text>
+  <text x="48" y="256" fill="#9CA3AF" font-family="Inter, system-ui, sans-serif" font-size="18">Anonymous profiles &amp; consent-based reveal</text>
+
+  <!-- Stack pills -->
+  <rect x="48" y="388" width="154" height="32" rx="8" fill="#141923" stroke="rgba(255,255,255,0.10)" />
+  <text x="62" y="408" fill="#D1D5DB" font-family="ui-monospace, monospace" font-size="12">Cloudflare Workers</text>
+  <rect x="212" y="388" width="136" height="32" rx="8" fill="#141923" stroke="rgba(255,255,255,0.10)" />
+  <text x="226" y="408" fill="#D1D5DB" font-family="ui-monospace, monospace" font-size="12">Durable Objects</text>
+  <rect x="358" y="388" width="108" height="32" rx="8" fill="#141923" stroke="rgba(255,255,255,0.10)" />
+  <text x="374" y="408" fill="#D1D5DB" font-family="ui-monospace, monospace" font-size="12">Gemini API</text>
+</svg>

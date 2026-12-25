@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 725 500" fill="none">
+  <rect width="725" height="500" fill="#0B0E14" />
+  <defs>
+    <radialGradient id="agentos-glow" cx="72%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.28" />
+      <stop offset="55%" stop-color="#8B5CF6" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#0B0E14" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="agentos-grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="rgba(255,255,255,0.045)" stroke-width="1" />
+    </pattern>
+  </defs>
+  <rect width="725" height="500" fill="url(#agentos-grid)" />
+  <rect width="725" height="500" fill="url(#agentos-glow)" />
+
+  <!-- 2x2 Agent Orchestration Graph -->
+  <rect x="408" y="118" width="124" height="68" rx="12" fill="#121722" stroke="rgba(59,130,246,0.45)" />
+  <text x="424" y="148" fill="#60A5FA" font-family="ui-monospace, monospace" font-size="11">AGENT 01</text>
+  <text x="424" y="169" fill="#F3F4F6" font-family="Inter, sans-serif" font-weight="600" font-size="14">Research</text>
+
+  <rect x="556" y="118" width="124" height="68" rx="12" fill="#121722" stroke="rgba(139,92,246,0.45)" />
+  <text x="572" y="148" fill="#A78BFA" font-family="ui-monospace, monospace" font-size="11">AGENT 02</text>
+  <text x="572" y="169" fill="#F3F4F6" font-family="Inter, sans-serif" font-weight="600" font-size="14">Analysis</text>
+
+  <rect x="408" y="214" width="124" height="68" rx="12" fill="#121722" stroke="rgba(139,92,246,0.45)" />
+  <text x="424" y="244" fill="#A78BFA" font-family="ui-monospace, monospace" font-size="11">AGENT 03</text>
+  <text x="424" y="265" fill="#F3F4F6" font-family="Inter, sans-serif" font-weight="600" font-size="14">Critic</text>
+
+  <rect x="556" y="214" width="124" height="68" rx="12" fill="#121722" stroke="rgba(59,130,246,0.45)" />
+  <text x="572" y="244" fill="#60A5FA" font-family="ui-monospace, monospace" font-size="11">AGENT 04</text>
+  <text x="572" y="265" fill="#F3F4F6" font-family="Inter, sans-serif" font-weight="600" font-size="14">Writer</text>
+
+  <line x1="532" y1="152" x2="556" y2="152" stroke="#60A5FA" stroke-width="1.5" />
+  <line x1="618" y1="186" x2="618" y2="214" stroke="#A78BFA" stroke-width="1.5" />
+  <line x1="556" y1="248" x2="532" y2="248" stroke="#A78BFA" stroke-width="1.5" />
+
+  <rect x="408" y="306" width="272" height="36" rx="8" fill="rgba(59,130,246,0.10)" stroke="rgba(59,130,246,0.3)" />
+  <text x="434" y="328" fill="#BFDBFE" font-family="ui-monospace, monospace" font-size="12">HITL APPROVALS + STATE RECOVERY</text>
+
+  <!-- Typography -->
+  <rect x="48" y="48" width="194" height="28" rx="14" fill="rgba(59,130,246,0.12)" stroke="rgba(59,130,246,0.35)" />
+  <text x="64" y="66" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="12" letter-spacing="1.2">MULTI-AGENT AI WORKFORCE</text>
+  <text x="48" y="218" fill="#F3F4F6" font-family="Inter, system-ui, sans-serif" font-weight="700" font-size="52" letter-spacing="-1.5">AgentOS</text>
+  <text x="48" y="256" fill="#9CA3AF" font-family="Inter, system-ui, sans-serif" font-size="18">Local-first orchestration &amp; persistent memory</text>
+
+  <!-- Stack pills -->
+  <rect x="48" y="388" width="106" height="32" rx="8" fill="#141923" stroke="rgba(255,255,255,0.10)" />
+  <text x="62" y="408" fill="#D1D5DB" font-family="ui-monospace, monospace" font-size="12">LangGraph</text>
+  <rect x="164" y="388" width="84" height="32" rx="8" fill="#141923" stroke="rgba(255,255,255,0.10)" />
+  <text x="178" y="408" fill="#D1D5DB" font-family="ui-monospace, monospace" font-size="12">Ollama</text>
+  <rect x="258" y="388" width="78" height="32" rx="8" fill="#141923" stroke="rgba(255,255,255,0.10)" />
+  <text x="274" y="408" fill="#D1D5DB" font-family="ui-monospace, monospace" font-size="12">FAISS</text>
+</svg>

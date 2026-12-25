@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 725 500" fill="none">
+  <rect width="725" height="500" fill="#0B0E14" />
+  <defs>
+    <radialGradient id="sunvai-glow" cx="72%" cy="34%" r="62%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.26" />
+      <stop offset="55%" stop-color="#3B82F6" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#0B0E14" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="sunvai-grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="rgba(255,255,255,0.045)" stroke-width="1" />
+    </pattern>
+  </defs>
+  <rect width="725" height="500" fill="url(#sunvai-grid)" />
+  <rect width="725" height="500" fill="url(#sunvai-glow)" />
+
+  <!-- Triage pipeline visual -->
+  <rect x="424" y="114" width="244" height="54" rx="12" fill="#121722" stroke="rgba(59,130,246,0.35)" />
+  <text x="444" y="146" fill="#93C5FD" font-family="ui-monospace, monospace" font-size="13">01 / INTAKE &amp; VALIDATION</text>
+
+  <line x1="546" y1="168" x2="546" y2="198" stroke="rgba(167,139,250,0.5)" stroke-width="1.5" />
+
+  <rect x="424" y="198" width="244" height="54" rx="12" fill="#121722" stroke="rgba(139,92,246,0.4)" />
+  <text x="444" y="230" fill="#C4B5FD" font-family="ui-monospace, monospace" font-size="13">02 / LANGCHAIN TRIAGE</text>
+
+  <line x1="546" y1="252" x2="546" y2="282" stroke="rgba(96,165,250,0.5)" stroke-width="1.5" />
+
+  <rect x="424" y="282" width="244" height="54" rx="12" fill="#121722" stroke="rgba(255,255,255,0.16)" />
+  <text x="444" y="314" fill="#E5E7EB" font-family="ui-monospace, monospace" font-size="13">03 / RESPONSE SYNTHESIS</text>
+
+  <!-- Typography -->
+  <rect x="48" y="48" width="184" height="28" rx="14" fill="rgba(139,92,246,0.12)" stroke="rgba(139,92,246,0.35)" />
+  <text x="64" y="66" fill="#C4B5FD" font-family="ui-monospace, monospace" font-size="12" letter-spacing="1.2">AI GRIEVANCE PORTAL</text>
+  <text x="48" y="218" fill="#F3F4F6" font-family="Inter, system-ui, sans-serif" font-weight="700" font-size="52" letter-spacing="-1.5">Sunvai</text>
+  <text x="48" y="256" fill="#9CA3AF" font-family="Inter, system-ui, sans-serif" font-size="18">Classification, triage &amp; response drafting</text>
+
+  <!-- Stack pills -->
+  <rect x="48" y="388" width="96" height="32" rx="8" fill="#141923" stroke="rgba(255,255,255,0.10)" />
+  <text x="64" y="408" fill="#D1D5DB" font-family="ui-monospace, monospace" font-size="12">FastAPI</text>
+  <rect x="154" y="388" width="114" height="32" rx="8" fill="#141923" stroke="rgba(255,255,255,0.10)" />
+  <text x="168" y="408" fill="#D1D5DB" font-family="ui-monospace, monospace" font-size="12">PostgreSQL</text>
+  <rect x="278" y="388" width="104" height="32" rx="8" fill="#141923" stroke="rgba(255,255,255,0.10)" />
+  <text x="292" y="408" fill="#D1D5DB" font-family="ui-monospace, monospace" font-size="12">LangChain</text>
+</svg>

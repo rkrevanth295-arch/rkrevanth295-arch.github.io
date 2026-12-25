@@ -1,0 +1,164 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 4852 >>
+stream
+BT
+/F2 18.0 Tf
+1 0 0 1 44.0 758.0 Tm
+(REVANTH KAUSHIK RASKAS) Tj
+/F1 9.0 Tf
+1 0 0 1 44.0 743.0 Tm
+(Hyderabad, India  |  rkrevanth295@gmail.com  |  github.com/rkrevanth295-arch) Tj
+/F1 9.0 Tf
+1 0 0 1 44.0 731.0 Tm
+(LinkedIn: linkedin.com/in/revanth-kaushik-raskas-ab1542324) Tj
+/F2 11.0 Tf
+1 0 0 1 44.0 711.0 Tm
+(SUMMARY) Tj
+/F1 9.2 Tf
+1 0 0 1 44.0 698.0 Tm
+(Third-year Computer Science Engineering student specializing in full-stack development, backend) Tj
+/F1 9.2 Tf
+1 0 0 1 44.0 686.0 Tm
+(architecture, and AI-powered applications. Focused on secure APIs \(JWT, OAuth 2.0, RBAC, OWASP\),) Tj
+/F1 9.2 Tf
+1 0 0 1 44.0 674.0 Tm
+(RAG pipelines, multi-agent orchestration, PostgreSQL/PostGIS, and Docker/AWS deployment.) Tj
+/F2 11.0 Tf
+1 0 0 1 44.0 656.0 Tm
+(TECHNICAL SKILLS) Tj
+/F1 9.0 Tf
+1 0 0 1 44.0 643.0 Tm
+(Languages: Python, Java, TypeScript, JavaScript, SQL, Bash) Tj
+/F1 9.0 Tf
+1 0 0 1 44.0 631.0 Tm
+(Backend & DB: FastAPI, REST APIs, SQLAlchemy, Pydantic, NestJS, Prisma, PostgreSQL, PostGIS, Redis) Tj
+/F1 9.0 Tf
+1 0 0 1 44.0 619.0 Tm
+(Frontend: React, Tailwind CSS, Leaflet.js, HTML5, CSS3) Tj
+/F1 9.0 Tf
+1 0 0 1 44.0 607.0 Tm
+(AI / GenAI: OpenAI API, Anthropic API, LangChain, LangGraph, Ollama, RAG, Embeddings, FAISS, Pinecone, pgvector) Tj
+/F1 9.0 Tf
+1 0 0 1 44.0 595.0 Tm
+(Security & Testing: OWASP Top 10, OWASP LLM Top 10, Prompt Injection Defense, AI Guardrails, JWT, OAuth 2.0, RBAC, Pytest, HTTPX) Tj
+/F1 9.0 Tf
+1 0 0 1 44.0 583.0 Tm
+(DevOps & Cloud: Docker, Docker Compose, AWS, Linux, Git, GitHub Actions) Tj
+/F2 11.0 Tf
+1 0 0 1 44.0 565.0 Tm
+(EXPERIENCE) Tj
+/F2 9.5 Tf
+1 0 0 1 44.0 552.0 Tm
+(Software Developer Intern - K.G. Reddy College of Engineering & Technology, Hyderabad \(June 2026 - Present\)) Tj
+/F1 9.0 Tf
+1 0 0 1 44.0 540.0 Tm
+(Project: Institutional Accreditation Automation Platform \(NAAC / OBE\)) Tj
+/F1 9.0 Tf
+1 0 0 1 44.0 528.0 Tm
+(- Developing dashboards and review workflows for NAAC / OBE documentation and academic outcomes.) Tj
+/F1 9.0 Tf
+1 0 0 1 44.0 516.0 Tm
+(- Building backend services and data workflows with NestJS, Prisma, and PostgreSQL.) Tj
+/F1 9.0 Tf
+1 0 0 1 44.0 504.0 Tm
+(- Implementing JWT authentication, role-based access control \(RBAC\), and password-reset flows.) Tj
+/F2 9.5 Tf
+1 0 0 1 44.0 488.0 Tm
+(Research Intern - Chaitanya Bharathi Institute of Technology \(CBIT\) \(May 2025 - September 2025\)) Tj
+/F1 9.0 Tf
+1 0 0 1 44.0 476.0 Tm
+(Project: Multimodal Prescription Translator \(NLP & Computer Vision\) | 100-hour internship) Tj
+/F1 9.0 Tf
+1 0 0 1 44.0 464.0 Tm
+(- Explored Natural Language Processing and Computer Vision under Dr. Ramakrishna Kolikipogu.) Tj
+/F2 11.0 Tf
+1 0 0 1 44.0 446.0 Tm
+(PROJECTS) Tj
+/F2 9.5 Tf
+1 0 0 1 44.0 433.0 Tm
+(Wobble - Full-Stack Social Platform \(In Progress\)) Tj
+/F1 9.0 Tf
+1 0 0 1 44.0 421.0 Tm
+(- Privacy-focused anonymous social platform with customizable avatars, mutual-interest matching,) Tj
+/F1 9.0 Tf
+1 0 0 1 44.0 409.0 Tm
+(  consent-based identity revelation, real-time communication, and AI integration.) Tj
+/F1 9.0 Tf
+1 0 0 1 44.0 397.0 Tm
+(  Stack: React, TypeScript, Tailwind CSS, Cloudflare Workers, Cloudflare D1, Durable Objects, Gemini API.) Tj
+/F2 9.5 Tf
+1 0 0 1 44.0 382.0 Tm
+(Sunvai - AI-Powered Student Grievance Portal) Tj
+/F1 9.0 Tf
+1 0 0 1 44.0 370.0 Tm
+(- AI-assisted grievance management supporting classification, triage, and response generation.) Tj
+/F1 9.0 Tf
+1 0 0 1 44.0 358.0 Tm
+(  Stack: Python, FastAPI, PostgreSQL, LangChain, OpenAI API, React, Tailwind CSS.) Tj
+/F2 9.5 Tf
+1 0 0 1 44.0 343.0 Tm
+(AgentOS - Autonomous Multi-Agent AI Workforce) Tj
+/F1 9.0 Tf
+1 0 0 1 44.0 331.0 Tm
+(- Local-first multi-agent platform coordinating Research, Analysis, Critic, and Writer agents with) Tj
+/F1 9.0 Tf
+1 0 0 1 44.0 319.0 Tm
+(  shared state, persistent memory, human-in-the-loop approvals, and workflow recovery.) Tj
+/F1 9.0 Tf
+1 0 0 1 44.0 307.0 Tm
+(  Stack: Python, FastAPI, LangGraph, Ollama, PostgreSQL, FAISS, React, TypeScript.) Tj
+/F2 9.5 Tf
+1 0 0 1 44.0 292.0 Tm
+(PersonalRAG - AI Knowledge Assistant) Tj
+/F1 9.0 Tf
+1 0 0 1 44.0 280.0 Tm
+(- Document QA system with text chunking, embedding generation, FAISS indexing, and grounded retrieval.) Tj
+/F1 9.0 Tf
+1 0 0 1 44.0 268.0 Tm
+(  Stack: Python, LangChain, FAISS, OpenAI API.) Tj
+/F2 11.0 Tf
+1 0 0 1 44.0 250.0 Tm
+(EDUCATION, ACHIEVEMENTS & CERTIFICATIONS) Tj
+/F1 9.0 Tf
+1 0 0 1 44.0 237.0 Tm
+(Education: B.Tech - Computer Science & Engineering, K.G. Reddy College of Engineering & Technology \(2024-2028\) | CGPA: 7.8/10) Tj
+/F1 9.0 Tf
+1 0 0 1 44.0 225.0 Tm
+(Achievements: 1st Prize - ICARUS Hackathon \(KGRCET\) | 2nd Runner-Up - Neuroverse \(JBIET\) | 2nd Runner-Up - Tech Sudhee) Tj
+/F1 9.0 Tf
+1 0 0 1 44.0 213.0 Tm
+(Certifications: EF SET English Certificate \(C1 Advanced\) | AI/ML for Geodata Analysis \(IIRS, ISRO\) | Microsoft AI Innovators Hub) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000005161 00000 n 
+0000005231 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+5306
+%%EOF
