@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://revanthkaushik.dev/sitemap.xml
+Sitemap: https://rkrevanth295-arch.github.io/sitemap.xml
